@@ -4,7 +4,7 @@
  * Description: Centralized control panel to toggle shipping methods ON/OFF and schedule auto-enable/disable across all WooCommerce shipping zones
  * Version: 1.0.1
  * Author: Eric Zaragoza
- * Author URI: https://yourwebsite.com
+ * Author URI: https://eric-zaragoza-portfolio.vercel.app/
  * License: GPL-2.0+
  * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain: zone-shipping-toggle
